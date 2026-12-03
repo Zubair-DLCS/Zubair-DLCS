@@ -1,6 +1,6 @@
 ### Hi, I'm Zubair
 
-I am an **Assistant Professor** of Computer Science in **Higher Education Department**, Khyber Pakhtunkhwa, Pakistan. I am pursuing my PhD in Machine Learning at the **University of Malakand**, Pakistan, 
+I am an **Assistant Professor** of Computer Science in **Higher Education Department**, Khyber Pakhtunkhwa, Pakistan. I am  Machine Learning researcher at the **University of Malakand**, Pakistan, 
 
 I train M.L models and then evaluate them in adversarial conditions, finding out their weaknesses and ways to improve their accuracy and reliability. my projects ask one of two questions:
 
