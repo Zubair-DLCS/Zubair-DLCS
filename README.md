@@ -2,7 +2,7 @@
 
 I am an **Assistant Professor** of Computer Science in **Higher Education Department**, Khyber Pakhtunkhwa, Pakistan. Presently, I am also contributing as Research Associate to an HEC funded project titled “ SpectroJam-Net: A Deep Learning Framework for Robust Jamming Detection in Wireless Communication Systems using Spectrogram Analysis”, at the University of Malakand. 
 
-My research focus on training M.L models and then evaluate them in adversarial conditions, finding out their weaknesses and improve their accuracy and reliability. 
+My research focus on training M.L models and evaluate them in adversarial conditions, finding out their weaknesses and improve their accuracy and reliability. 
 
 My projects mostly answer one of two questions:
 
